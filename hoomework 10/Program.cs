@@ -4,11 +4,11 @@ using System.Collections.Generic;
 
 // A spanning tree connects all the vertices in a graph
 // without creating any cycles.
-A minimum spanning tree is a spanning tree that connects all the vertices with a minimum total weight.
-The number of edges of the graph that have weight 1 is minimized.
+//A minimum spanning tree is a spanning tree that connects all the vertices with a minimum total weight.
+//The number of edges of the graph that have weight 1 is minimized.
 
 // A2.
-The MST for this graph will have 5 edges as there are 6 vertices.
+//The MST for this graph will have 5 edges as there are 6 vertices.
 // V - 1 = 6 - 1 = 5.
 // repeating an old edge or vertex.// No old vertex or edge is repeated on each new edge.
 // creating a cycle. We need V - 1 edges to connect
